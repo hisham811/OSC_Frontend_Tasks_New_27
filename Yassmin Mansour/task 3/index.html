@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanderly - Travel Destinations</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <h2 class="logo">Wanderly</h2>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#destinations">Destinations</a>
+            <a href="#flip-card">Positions</a>
+            <a href="#">News</a>
+        </nav>
+
+        <button class="contact-btn">Contact</button>
+    </header>
+
+    <section class="hero">
+        <h1>Travel Destinations</h1>
+        <p>
+            Discover four of the most beautiful places on earth.
+            Hover over a card to see the image zoom, the card lift and
+            the ribbon tilt, all built with pure HTML and CSS.
+        </p>
+    </section>
+
+    <section class="destinations" id="destinations">
+        <h2 class="section-title">Top Destinations</h2>
+
+        <div class="cards-container">
+
+            <div class="card">
+                <span class="tag top-pick">Top Pick</span>
+                <img src="photos/paris.jpg" alt="Paris">
+                <div class="card-content">
+                    <h3>Paris</h3>
+                    <p>The city of lights, art, cafes and the Eiffel Tower.</p>
+                    <a href="#" class="book-btn">Book Now</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <span class="tag popular">Popular</span>
+                <img src="photos/tokyo.jpg" alt="Tokyo">
+                <div class="card-content">
+                    <h3>Tokyo</h3>
+                    <p>Neon streets, ancient temples and incredible food.</p>
+                    <a href="#" class="book-btn">Book Now</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <span class="tag sale">Sale</span>
+                <img src="photos/cairo.jpg" alt="Cairo">
+                <div class="card-content">
+                    <h3>Cairo</h3>
+                    <p>Home of the pyramids and thousands of years of history.</p>
+                    <a href="#" class="book-btn">Book Now</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <span class="tag new">New</span>
+<img src="photos/Iceland.jpg" alt="icelandd">
+                <div class="card-content">
+                    <h3>Iceland</h3>
+                    <p>Waterfalls, glaciers and the magical northern lights.</p>
+                    <a href="#" class="book-btn">Book Now</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="flip-section" id="flip-card">
+        <h2 class="section-title">3D Flip Card</h2>
+
+        <div class="flip-container">
+            <div class="flip-card">
+                <div class="flip-front">
+                    <h3>Hover me</h3>
+                    <p>Front side of the card.</p>
+                </div>
+
+                <div class="flip-back">
+                    <h3>Surprise!</h3>
+                    <p>Back side of the card.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <button class="back-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+        ↑
+    </button>
+
+</body>
+</html>
