@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+</head>
+<body>
+
+    <header>
+        <h1>Your Name</h1>
+        <p>Frontend developer - specialized in clean code and semantic HTML</p>
+        <hr>
+
+        <nav>
+            <a href="#summary">summary</a> |
+            <a href="#skills">skills</a> |
+            <a href="#contact">contact me</a> |
+            Email: <a href="mailto:example@gmail.com">example@gmail.com</a>
+        </nav>
+        <hr>
+    </header>
+
+    <main>
+        <section id="summary">
+            <h2>personal summary</h2>
+            <p>An enthusiastic web developer experienced in building foundational structures. I focus on Semantic Principles and ensuring Accessibility.</p>
+            <p>This page demonstrates the power of HTML in organizing content structure.</p>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Media</h2>
+            <p>placeholder image:</p>
+            <!-- <div style="width: 133px; height: 200px; background-color: #ff7900; color: white; display: flex; align-items: center; justify-content: center;">
+                portfolio
+            </div> -->
+            <div>
+                <img src="photo1.jpg" width="300" height="300">
+            </div>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Quick links</h2>
+            <ul>
+                <li><a href="https://www.linkedin.com/" target="_blank">Linkedin Profile</a></li>
+                <li><a href="https://github.com/" target="_blank">GitHub profile</a></li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <section id="skills">
+            <h2>skills</h2>
+            <ol reversed>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JS</li>
+            </ol>
+        </section>
+
+        <hr>
+
+        <section id="contact">
+            <h2>contact form and data collection</h2>
+
+            <form action="#" method="get">
+
+                <p>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" placeholder="Your Name">
+                </p>
+
+                <p>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="your@example.com">
+                </p>
+
+                <p>
+                    <label for="password">password:</label>
+                    <input type="password" id="password" name="password" placeholder="min 8 characters" minlength="8">
+                </p>
+
+                <h3>Scheduling</h3>
+
+                <p>
+                    <label for="appointment">Appointment Date:</label>
+                    <input type="date" id="appointment" name="appointment">
+                </p>
+
+                <p>
+                    <label for="time">Prefered time:</label>
+                    <input type="time" id="time" name="time">
+                </p>
+
+                <h3>file and preferences</h3>
+
+                <p>
+                    <label for="cv">Upload CV:</label>
+                    <input type="file" id="cv" name="cv">
+                </p>
+
+                <p>
+                    <label for="color">Select Profile color</label>
+                    <input type="color" id="color" name="color" value="#0000ff">
+                </p>
+
+                <h3>Dropdowns and Range</h3>
+
+                <p>
+                    <select id="country" name="country">
+
+                        <optgroup label="Asia">
+                            <option value="north-korea">North korea</option>
+                            <option value="south-korea">South korea</option>
+                            <option value="china">china</option>
+                        </optgroup>
+
+                        <optgroup label="Europe">
+                            <option value="france">France</option>
+                            <option value="england">England</option>
+                            <option value="portugal">Portugal</option>
+                        </optgroup>
+
+                        <optgroup label="Africa">
+                            <option value="egypt" selected>Egypt</option>
+                            <option value="mali">Mali</option>
+                            <option value="morocco">Morocco</option>
+                        </optgroup>
+
+                    </select>
+                </p>
+
+                <p>
+                    <label for="browser">Search for browser:</label>
+                    <input type="text" id="browser" name="browser" list="browsers" placeholder="e.g: chrome, firefox">
+
+                    <datalist id="browsers">
+                        <option value="Chrome">
+                        <option value="Firefox">
+                        <option value="Edge">
+                        <option value="Safari">
+                    </datalist>
+                </p>
+
+                <p>
+                    <label for="satisfaction">Satisfaction level</label>
+                    <input type="range" id="satisfaction" name="satisfaction" min="0" max="100" value="50">
+                </p>
+
+                <h3>gender</h3>
+
+                <p>
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">male</label><br>
+
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">female</label>
+                </p>
+
+                <h3>interests</h3>
+
+                <p>
+                    <input type="checkbox" id="coding" name="interests" value="coding">
+                    <label for="coding">coding</label><br>
+
+                    <input type="checkbox" id="design" name="interests" value="design">
+                    <label for="design">design</label>
+                </p>
+
+                <p>
+                    <textarea name="message" rows="15" cols="28" placeholder="Write Your message..."></textarea>
+                </p>
+
+                <button type="reset">Clear Form</button>
+                <button type="submit">Send Message</button>
+                <button type="button">Simple button</button>
+
+            </form>
+        </section>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>Built entirely with HTML5 &copy; 2026</p>
+    </footer>
+
+</body>
+</html>
