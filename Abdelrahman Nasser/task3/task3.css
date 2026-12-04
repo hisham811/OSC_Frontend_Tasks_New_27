@@ -1,0 +1,126 @@
+/* .nav {
+    display: block;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    /* z-index: stays above the cards */
+/* background: #f1f4f9;
+    padding: 8px 0;
+    margin-bottom: 16px; */
+
+
+/* .nav span {
+    display: inline-block;
+    margin-right: 20px;
+    font-size: 0.95rem;
+
+} */
+
+
+
+.nav {
+    display: block;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: #f1f4f9;
+    padding: 8px 0;
+    margin-bottom: 16px;
+    border-radius: 3px;
+}
+
+.nav span {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+.nav .logo {
+    font-weight: bold;
+    margin-right: 30px;
+}
+
+.nav a {
+    color: #1b2540;
+
+}
+
+
+.box {
+    display: block;
+    background: #fff;
+    border-radius: 10px;
+    padding: 30px;
+    margin-bottom: 16px;
+    text-align: center;
+    box-shadow: -4px 10px 30px 0px rgba(83, 54, 4, 0.25);
+}
+
+.cards {
+    display: block;
+    font-size: 0;
+    margin-bottom: 16px;
+}
+
+.card {
+    display: inline-block;
+    vertical-align: top;
+    width: 23.4%;
+    margin-right: 2%;
+    margin-bottom: 16px;
+    font-size: 16px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: -4px 10px 30px 0px rgba(83, 54, 4, 0.25);
+}
+
+.card {
+    overflow: hidden;
+    transition: transform .4s ease, box-shadow .4s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: -4px 18px 36px 0px rgba(83, 54, 4, 0.35);
+}
+
+.card img {
+    display: block;
+    width: 100%;
+    height: 170px;
+    transition: transform .6s ease;
+    background-color: #1b2540;
+}
+
+.card:hover img {
+    transform: scale(1.12);
+}
+
+.cards .card:last-child {
+    margin-right: 0;
+}
+
+.info {
+    position: relative;
+    z-index: 1;
+    background: #fff;
+}
+
+.btn {
+    display: inline-block;
+    background: #1b2540;
+}
+
+.front {
+    width: 260px;
+    margin: 50px auto;
+    padding: 24px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, .12);
+}
+
+.front:hover {
+    transform: scale(1.12);
+    transition: transform .6s ease;
+
+}

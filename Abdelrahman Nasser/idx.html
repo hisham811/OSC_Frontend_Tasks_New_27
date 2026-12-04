@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PORTFOLIO</title>
+</head>
+
+<body>
+    <header>
+        <h1>Abdelrhman Nasr</h1>
+        <p>Frontend developer</p>
+    </header>
+    <hr>
+    <br>
+    <nav>
+        <a href="#summary">summary</a> |
+        <a href="#skills">skills</a> |
+        <a href="#contact">contact me</a> |
+        Email: <a href="mailto:example@gmail.com">abdelrhmannasr11@gmail.com</a>
+    </nav>
+    <main>
+        <h2>personal info </h2>
+        <p>An enthusiastic web developer experienced in building foundational structures. I focus on Semantic Principles
+            and ensuring Accessibility
+        </p>
+        <hr>
+        <h3>media</h3>
+        <p>place holder photo</p>
+        <img src="gojo.jpg" alt="gojo" width="350">
+        <hr>
+
+        <h2>Quick links</h2>
+        <ul>
+            <li><a href="https://www.linkedin.com/" target="_blank">Linkedin Profile</a></li>
+            <li><a href="https://github.com/" target="_blank">GitHub profile</a></li>
+        </ul>
+        <hr>
+
+
+        <ol reversed>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JS</li>
+        </ol>
+        <hr>
+        <h2><b>contact form and data collection</form></b></h2>
+        <label for="Name">Name : </label>
+        <input type="text" id="name" name="name" placeholder="Your Name" required>
+        <br>
+        <br>
+        <label for="Email">Email : </label>
+        <input type="email" id="email" name="email" placeholder="youraddress@gmail.com" required>
+        <br><br>
+        <label for="password">password : </label>
+        <input type="password" id="password" name="password" placeholder="Your password" required>
+        <br><br>
+        <h3>Schedulling</h3>
+        <label for="date">Appointment Date:</label>
+        <input type="date" id="date" name="date">
+        <br><br>
+        <label for="time">Prefered time:</label>
+        <input type="time" id="time" name="time">
+        <br><br>
+
+        <h3>file and preferences</h3>
+        <label for="cv">Uplode CV:</label>
+        <input type="file" id="cv" name="cv">
+        <br><br>
+        <label for="color">Select Profile color</label>
+        <input type="color" id="color" name="color">
+        <br><br>
+        <h3>dropdowns and range </h3>
+        <br>
+        <label for="country">select country :</label>
+        <select id="country" name="country">
+            <optgroup label="Asia">
+                <option value="north-korea">North korea</option>
+                <option value="south-korea">South korea</option>
+                <option value="china">china</option>
+            </optgroup>
+            <optgroup label="Europe">
+                <option value="france">France</option>
+                <option value="england">England</option>
+                <option value="portugal">Portugal</option>
+            </optgroup>
+            <optgroup label="Africa">
+                <option value="egypt" selected>Egypt</option>
+                <option value="mali">Mali</option>
+                <option value="morocco">Morocco</option>
+            </optgroup>
+
+            </datalist>
+        </select>
+        <br><br>
+        <label for="browser">Search for browser:</label>
+        <input list="browsers" id="browser" name="browser" placeholder="e.g: chrome,brave .....">
+        <br><br>
+        <label for="satisfaction">Satisfaction level</label>
+        <input type="range" id="satisfaction" name="satisfaction" min="0" max="100" value="50">
+        <h3>gender</h3>
+
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">male</label><br>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">female</label>
+        <br>
+        <h3>Intrests</h3>
+        <input type="checkbox" id="coding" name="Intrests" value="coding">
+        <label for="coding">coding</label><br>
+        <input type="checkbox" id="gaming" name="intrest" value="gaming">
+        <label for="gaming">gaming</label>
+        <br><br>
+        <h3>write your messages</h3>
+        <label for="message" hidden>Message</label>
+        <textarea id="message" name="message" rows="20" cols="40" placeholder="Write Your message..."></textarea>
+        <br><br>
+        <button type="reset">Clear Form</button>
+        <button type="submit">Send Message</button>
+        <button type="button">Simple button</button>
+        <hr>
+        <footer>
+            <p>Built entirely by hadry &copy; 2026</p>
+        </footer>
+    </main>
+
+</body>
+
+</html>
