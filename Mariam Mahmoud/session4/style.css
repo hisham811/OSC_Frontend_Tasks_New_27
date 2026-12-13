@@ -1,0 +1,283 @@
+*{
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+header{
+    /* background-color: #1C1C45; */
+    background-color: #202A4E;
+    display: flex;
+    border-radius: 15px;
+    height: 80px;
+    margin: 20px 25px 0 ;
+    color: white;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+}
+.start h1{
+    font-size: 26px;
+    color: rgb(132, 230, 255);
+}
+.start button{
+    background-color: rgb(132, 230, 255) ;
+    color:black;
+    border-radius: 10px;
+    padding: 12px 20px;
+    font-weight: 600;
+    border-style: solid;
+    border-color: rgb(132, 230, 255);
+}
+.parent .container{
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    grid-template-rows: 300px 180px ;
+    gap:15px 15px;
+    margin: 0px 5px;
+    padding: 20px;
+    
+}
+.parent .container .one{
+    /* background-color: #222045; */
+     background-color:#252C51;
+    border-radius: 15px;
+    padding: 50px;
+    line-height: 1.5;
+    color:white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+}
+.parent .container .one .inst{
+    font-size: 20px;
+    font-weight: 600;
+    color:mediumpurple;
+}
+.parent .container .two{
+    /* background-color: #18183c; */
+    background-color: #172141;
+     border-radius: 15px;
+     display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 35px;
+     overflow: hidden;
+    border-style: dashed;
+    border-color: white;
+    border-width:2px ;
+    position: relative;
+    
+}
+.parent .container .three{
+    /* background-color: #281f45; */
+    background-color: #2F2A5B;
+     border-radius: 15px;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     padding: 30px;
+     line-height: 3;
+     color:white;
+     justify-content: center;
+}
+.parent .container .three .score{
+    color:rgb(242, 215, 165);
+    font-size: 20px;
+}
+.parent .container .four{
+    /* background-color: #19193e; */
+    background-color: #202A4E;
+     border-radius: 15px;
+      display: flex;
+    justify-content: space-around;
+    align-items: center;
+   
+}
+.parent .container .four .cont{
+    color: rgb(132, 230, 255);
+    font-size:20px ;
+    font-weight: 600;
+}
+.parent .container .four button{
+    /* background-color:#2c2a5a; */
+     background-color: #303B68;
+    border-radius: 10px;
+    padding: 12px 20px;
+    font-weight: 600;
+    border-style: solid;
+    color: white;
+    border-color: #303B68;
+}
+footer{
+    /* background-color: #222045; */
+    background-color: #202A4E;
+    color: white;
+    padding: 20px ;
+    text-align: center;
+    border-radius: 15px;
+    height: 60px;
+    margin:0 25px 20px ;
+}
+ .star {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    animation: falling 2.5s ease-in-out infinite;
+}
+@keyframes falling {
+    0%, 100% {
+        top: 25px;
+    }
+    50% {
+        top: calc(100% - 110px);
+    }
+}
+ .rocket {
+    position: absolute;
+    bottom: 20px;
+    animation: moving 5s ease-in-out infinite alternate;
+}
+@keyframes moving {
+    0% {
+        left: 3%;
+    }
+    100% {
+        left: calc(97% - 45px);
+    }
+}
+
+button {
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.start button:hover {
+    transform: scale(1.05);
+}
+@media (max-width: 900px){
+    .parent .container{
+        grid-template-columns: minmax(140px, 1fr) 2.5fr;
+        grid-template-rows: 380px auto;
+        gap: 12px;
+        padding: 15px;
+        margin: 0px ;
+    }
+    header{
+       margin: 15px 15px 0;
+       padding: 15px 20px;
+    }
+    .parent .container .one{
+       padding: 20px 12px;
+       text-align: center;
+
+    }
+    .parent .container .two {
+        overflow: hidden;
+    }
+    .parent .container .three{
+        padding: 20px 12px;
+        line-height: 2;
+        text-align: center;
+    }
+    .parent .container .four{
+       padding: 15px;
+        gap: 10px;
+        flex-wrap: nowrap;
+        /* justify-content: center; */
+    }
+    .parent .container .four button{
+        padding: 8px 14px;
+        text-wrap: nowrap;
+    }
+    .end{
+        margin: 0 15px 15px;
+    }
+.rocket {
+    animation-name: moving;
+    animation-duration: 3.5s;
+}
+.star {
+    animation-name: falling;
+}
+}
+  @media (max-width: 600px){
+    .parent .container{
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 280px 380px  auto;
+        gap: 18px;
+        padding: 15px;
+        margin: 0px ;
+    }
+    .parent .container .one,
+    .parent .container .two {
+    grid-column: 1 / 3;
+}
+     header{
+      flex-wrap: wrap;
+      justify-content: space-evenly;
+      height: auto;
+      gap: 10px;
+      
+    }
+    .start h1{
+        font-size: 22px;
+    }
+    .start p{
+        text-align: center;
+        flex-basis: 100%;
+        margin: 25px 0;
+        
+    }
+    .start button{
+        padding: 10px 22px;
+    }
+    .parent .container .one {
+    padding: 25px 15px;
+    text-align: center;
+    gap: 15px;
+    }
+    .parent .container .two {
+        overflow: hidden;
+    }
+    .parent .container .three{
+        padding: 20px 12px;
+        line-height: 2;
+        text-align: center;
+        display: flex;
+       flex-direction: column;
+       justify-content: center;
+       align-items: center;
+    }
+    .parent .container .four{
+        padding: 20px 15px;
+        gap: 18px;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+   
+    .parent .container .four .cont{
+        margin:15px 0;
+        text-wrap: nowrap;
+  }  
+  .parent .container .four button{
+        margin: 6px 0;
+        padding: 10px 15px;
+        text-wrap: nowrap;
+        font-size: 16px;
+    }
+    .end {
+    margin: 0 15px 15px;
+    }
+    .rocket {
+    animation-name: moving;
+    animation-duration: 3s;
+    }
+
+   .star {
+    animation-name: falling;
+   }
+  }
