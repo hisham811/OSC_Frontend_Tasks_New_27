@@ -1,0 +1,275 @@
+/* 
+button color: #8FE2FF ==> babyblue
+header background color: #202B4F ==> blackblue
+score background color: #302B5C ==> purple
+*/
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    min-height: 100vh;
+}
+
+header {
+    background-color: #202B4F;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 12px;
+}
+
+.logo {
+    color: #8FE2FF;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.Name-button {
+    background-color: #8FE2FF;
+    color: #141B33;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    transition: transform 0.2s, opacity 0.2s;
+}
+
+.Name-button:hover {
+    opacity: 0.9;
+    transform: scale(1.03);
+}
+
+.lets-play {
+    font-size: 15px;
+    color: #E0E6F8;
+}
+
+
+section {
+    display: grid;
+    grid-template-columns: 1fr 3fr; 
+    grid-template-rows: 2.5fr 1fr;  
+    gap: 15px;
+    flex: 1;
+}
+
+
+.instruction {
+    background-color: #202B4F;
+    color: white;
+    border-radius: 12px;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    text-align: center;
+}
+
+.instruction h2 {
+    color: #9A8CFF; 
+    font-size: 20px;
+}
+
+.instruction p {
+    font-size: 15px;
+    color: #E0E6F8;
+}
+
+
+.moving-imoje {
+    background-color: #18223F; 
+    border: 2px dashed #5C6B9C; 
+    border-radius: 12px;
+    position: relative;
+    min-height: 320px;
+    overflow: hidden;
+}
+
+
+.star {
+    position: absolute;
+    top: 10%;
+    left: 50%;
+    font-size: 32px;
+    
+    animation: moveStarY 2s linear infinite alternate;
+}
+
+@keyframes moveStarY {
+    0% {
+        top: 10%;
+    }
+    100% {
+        top: 70%;
+    }
+}
+
+
+.rocket {
+    position: absolute;
+    bottom: 10%;
+    left: 10%;
+    font-size: 36px;
+    
+    animation: moveRocketX 4s linear infinite alternate;
+}
+@keyframes moveRocketX {
+    0% {
+        left: 10%;
+    }
+    100% {
+        left: 90%;
+    }
+}
+
+.score {
+    background-color: #302B5C; 
+    color: white;
+    border-radius: 12px;
+    padding: 25px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+}
+
+.score-header {
+    color: #FFD166; 
+    font-size: 18px;
+}
+
+.score p {
+    font-size: 15px;
+    color: #E0E6F8;
+}
+
+
+.game-controls {
+    background-color: #202B4F;
+    border-radius: 12px;
+    padding: 25px 40px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.game-controls-header {
+    color: #8FE2FF;
+    font-size: 20px;
+}
+
+.moving-button {
+    background-color: #33406B;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.moving-button:hover {
+    background-color: #8FE2FF;
+    color: #202B4F;
+    font-weight: bold;
+}
+
+
+footer {
+    background-color: #202B4F;
+    color: #8FE2FF;
+    text-align: center;
+    padding: 18px;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+
+@media (max-width: 900px) {
+    section {
+        grid-template-columns: 1fr; 
+        grid-template-rows: auto;
+    }
+
+
+    .moving-imoje {
+        order: 1;
+        min-height: 280px;
+    }
+
+    .game-controls {
+        order: 2;
+    }
+
+    .score {
+        order: 3;
+    }
+
+    .instruction {
+        order: 4;
+    }
+}
+
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+        gap: 10px;
+    }
+
+    header {
+        flex-direction: column;
+        text-align: center;
+        padding: 15px;
+    }
+
+    .Name-button {
+        width: 100%;
+    }
+
+    .moving-imoje {
+        min-height: 240px;
+    }
+
+    .star {
+        font-size: 26px;
+    }
+
+    .rocket {
+        font-size: 30px;
+    }
+
+    .game-controls {
+        padding: 20px 15px;
+    }
+
+    .game-controls-header {
+        width: 100%;
+        text-align: center;
+    }
+
+    .moving-button {
+        flex: 1;
+        padding: 12px 10px;
+        font-size: 14px;
+    }
+}
